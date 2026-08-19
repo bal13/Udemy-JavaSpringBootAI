@@ -1,10 +1,16 @@
+class Laptop{
+    String model;
+    int price;
+}
+
+
 public class Demo {
     public static void main(String[] args) {
-        int x = 11;
+        
+        Laptop obj = new Laptop();
+        obj.model = "Lenovo Yoga";
+        obj.price = 1000;
 
-        if(x>10 && x<=20){
-            System.out.println("Hello");
-        }
-
+        System.out.println(obj.toString());
     }
 }
